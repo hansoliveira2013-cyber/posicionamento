@@ -1,0 +1,5 @@
+{
+  "name": "Copy of FN Transportes - Logistics Dashboard",
+  "description": "A React application for importing, mapping, analyzing, and exporting logistics Excel data with automated status calculation.",
+  "requestFramePermissions": []
+}
